@@ -1,0 +1,2 @@
+# pure-snippets
+Side project
